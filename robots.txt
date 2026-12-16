@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://classplepincers.github.io/nightingale-save-editor/sitemap.xml

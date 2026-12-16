@@ -1,0 +1,17 @@
+nightingale
+nightingale-windows
+nightingale-offline
+nightingale-tool
+nightingale-save-windows
+nightingale-save-offline
+nightingale-save-tool
+nightingale-save-editor
+nightingale-config-editor
+nightingale-profile-manager
+nightingale-save-editor-windows
+nightingale-resource-editor
+nightingale-stat-editor
+nightingale-realm-data
+nightingale-backups
+nightingale-saved-profiles
+nightingale-quick-restore
